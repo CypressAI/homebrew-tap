@@ -1,9 +1,9 @@
 cask "miito" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.43"
-  sha256 arm:   "f96db58e3aeca968728afbe249bb827d8262eb03cab14575d16366a2080435af",
-         intel: "483c080815ce3e1e500dd1a95cc8119cb42ef220af0793d808ca5061969cce20"
+  version "0.1.44"
+  sha256 arm:   "22e9a147e77a43cfbbb1de95c8f12d5cefaff09f0506c2eac5f69d563a868ed3",
+         intel: "e03179b573dd0585893d0d9813766d02568231231e056857a48de8c9e839cac2"
 
   url "https://github.com/CypressAI/miito-releases/releases/download/v#{version}/Miito-#{version}-#{arch}.dmg",
       verified: "github.com/CypressAI/miito-releases/"
